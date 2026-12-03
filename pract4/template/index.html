@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Таск чекер</title>
+</head>
+<body>
+    <div class="main-div">
+        <div class="header-div">
+            <h1>Список задач</h1>
+        </div>
+        <div class="new-task-div">
+            <form id="task-form">
+                <div class="form-header-div">
+                    <label>Добавить новую задачу</label>
+                </div>
+                <div class="form-input-div">
+                    <input id="task-label" type="text" placeholder="Название задачи">
+                    <textarea id="task-text" type="text" placeholder="Описание задачи"></textarea>
+                </div>
+                <div class="form-button-div">
+                    <button type="submit">Добавить задачу</button>
+                </div>
+            </form>
+        </div>
+        <div class="task-list-div">
+            <ul id="task-list" aria-label="Текущие задачи">
+                <li class="empty-message">Пока задач нет</li>
+            </ul>
+        </div>
+    </div>
+</body>
+<script src=".\..\static\script.js"></script>
+</html>
