@@ -14,14 +14,17 @@ function createTask(taskLabel, taskText) {
     text.textContent = taskText;
 
     const actions = document.createElement("div");
+    actions.className = "button-task-div"
 
     const redirectButton = document.createElement("button");
     redirectButton.dataset.action = "edit";
     redirectButton.textContent = "Редактировать";
+    redirectButton.className = "edit-button";
 
     const deleteButton = document.createElement("button");
     deleteButton.dataset.action = "delete";
     deleteButton.textContent = "Удалить";
+    deleteButton.className = "delete-button";
 
     actions.append(redirectButton, deleteButton);
     taskItem.append(label, text, actions);
@@ -45,6 +48,7 @@ function editTask(taskItem, button) {
     
     button.dataset.action = "save";
     button.textContent = "Сохранить";
+    button.className = "save-button";
 }
 
 
@@ -70,6 +74,7 @@ function saveTask(taskItem, button) {
 
     button.dataset.action = "edit";
     button.textContent = "Редактировать";
+    button.className = "edit-button";
 }
 
 
